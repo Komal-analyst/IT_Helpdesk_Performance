@@ -1,2 +1,3 @@
-# IT_Helpdesk_Performance
-Interactive Power BI dashboard analysing 1,57,890 IT helpdesk tickets (Jan 2023–Sep 2024). Built with Power Query, DAX and a star-schema model to track ticket volume, resolution time, SLA targets, technician performance and CSAT, and to recommend ways to improve support efficiency.
+# IT-Helpdesk-Analysis-Project
+IT Helpdesk Analysis Project: Developed an interactive Power BI dashboard to analyze IT helpdesk operations. The project involved visualizing ticket trends, resolution times, customer satisfaction, and technician performance, enabling data-driven insights for process optimization.
+![IT Helpdesk Analysis](IT_Helpdesk_Performance.pdf)
